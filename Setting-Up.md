@@ -35,7 +35,8 @@ VSConfig:
 GUIConfig:
 {"VS.par.currentGUIScreen":1,"VS.par.currentPTBScreen":2}
 
-- Note: the values shown are copied from an existing setup. These serve as examples, not recommendations. You need to check which values best fit your experimental setup.
+Note:
+the values shown are copied from an existing setup. These serve as examples, not recommendations. You need to check which values best fit your experimental setup.
 	
 	
 
