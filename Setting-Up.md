@@ -29,10 +29,10 @@ Both are json files, so properties should be written in the following format:
 
 {"PROPERTY1_NAME":VALUE,"PROPERTY2_NAME":VALUE}
 
-- Important initial properties you'd want to set are
-VSConfig:
-{"parallelPortNum":888,"syncSquareSizePix":60,"syncSquareLuminosity":255,"pixelConversionFactor":7.6923,"displaySyncSignal":[true],"sendMail":[true]}
-GUIConfig:
+- Important initial properties you'd want to set are \
+VSConfig: \
+{"parallelPortNum":888,"syncSquareSizePix":60,"syncSquareLuminosity":255,"pixelConversionFactor":7.6923,"displaySyncSignal":[true],"sendMail":[true]} \
+GUIConfig: \
 {"VS.par.currentGUIScreen":1,"VS.par.currentPTBScreen":2}
 
 Note:
