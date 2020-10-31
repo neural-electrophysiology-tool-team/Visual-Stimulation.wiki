@@ -11,9 +11,9 @@
 ## 2. Software
 - MATLAB 2019b or earlier (GUI crashes on 2020 at the moment)
 
-- Mex-File Utility for Fast MATLAB Port I_O (64-bit).html
+- Mex-File Utility for Fast MATLAB Port I_O (64-bit)
 
-- Psychtoolbox 
+- Psychtoolbox
 
 - Gstreamer (1,2 – 1.14.4 installed)
 
